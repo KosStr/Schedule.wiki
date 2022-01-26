@@ -1,2 +1,2 @@
 ER Diagram : 
-![](https://drive.google.com/drive/u/0/my-drive)
+![](https://github.com/KosStr/Schedule/blob/main/ScheduleER.png)
